@@ -49,7 +49,6 @@ The game was released for the platform JAMMA (arcade) with Atari 8-bit custom PC
 * Playfield dimensions 10w x 20h
 
 
-
 **Controls:**
 * Joystick: 3-way (down, left, right)
 * Buttons: 1 [Rotate]
