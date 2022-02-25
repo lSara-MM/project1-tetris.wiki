@@ -1,6 +1,5 @@
-[Pagina1](.HOME)
+[Home page](.HOME)
 
-# General Analysis
 ## **Genre**
 
 Tetris (1988) is a puzzle game published by Atari Games in which the goal is to stack blocks of different shapes until forming and eliminating horizontal lines. The game ran in B-type mode in which the player had to clear 10 or more lines to complete a level and points were awarded for each empty row at the top of the playfield. Challenges included various patterns of starting garbage and randomly appearing single blocks in the playfield.
