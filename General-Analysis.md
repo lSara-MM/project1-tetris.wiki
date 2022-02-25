@@ -16,11 +16,16 @@ Tetris (1988) is a puzzle game published by Atari Games in which the goal is to 
 
 - **Tetris 99**: This is a new version of tetris, being a multiplayer game developed by Nintendo in 2019 in which 99 players compete against each other, also belonging to the battle royale genre. 
 
+
+
+
 ## **Market Positioning** 
 
 The game only had one gameplay mode which advanced increasingly difficult on each level. Also, it had three different difficulties: easy, medium and hard, and it had a multiplayer modality. Thanks to its simplicity, a low price and availability in a lot of leisure places, it reached massive popularity.
 
 In 1989 Software Publisher Association gave Tetris two prizes as the best entertainment program and Critic’s Choice Prize for consumers. In the same year the Computer Gaming World granted it with the Compute. 
+
+
 
 
 ## **Technical profile**
