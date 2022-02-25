@@ -37,12 +37,9 @@ The game was released for the platform JAMMA (arcade) with Atari 8-bit custom PC
 **Monitor**:
  
 * Horizontal orientation
-
 * Video Resolution 262 x 240
 * CTR: 256 colors
-
 * Type: raster standard resolution
-
 * Playfield dimensions 10w x 20h
 
 
