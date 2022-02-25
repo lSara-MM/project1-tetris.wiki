@@ -8,7 +8,7 @@ Tetris (1988) is a puzzle game published by Atari Games in which the goal is to 
 
 - **Tetris**: This game for Electronika 60 was created by Alexey Pajitnov in 1984 using the programming language Pascal and is the original version of the game. His intention when creating this game was to make a computer version of the pentominoes game, which consists of fitting different pieces in a wooden box.
 
-![](https://www.bing.com/images/search?view=detailV2&ccid=S%2baaAJUS&id=9BAC9E86D9BF1948362DC3636938E97B40FA5912&thid=OIP.S-aaAJUS7mX-gz-vL62tqQHaFj&mediaurl=https%3a%2f%2ftetris.wiki%2fimages%2fe%2fea%2fOriginal_Tetris.png&cdnurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.4be69a009512ee65fe833faf2fadada9%3frik%3dEln6QHvpOGljww%26pid%3dImgRaw%26r%3d0&exph=600&expw=800&q=tetris+electronika+60&simid=608051396628778329&FORM=IRPRST&ck=67B837FFF5150B8EB1AA2FBCB818A96A&selectedIndex=2)
+![Tetris 1984](https://www.bing.com/images/search?view=detailV2&ccid=S%2baaAJUS&id=9BAC9E86D9BF1948362DC3636938E97B40FA5912&thid=OIP.S-aaAJUS7mX-gz-vL62tqQHaFj&mediaurl=https%3a%2f%2ftetris.wiki%2fimages%2fe%2fea%2fOriginal_Tetris.png&cdnurl=https%3a%2f%2fth.bing.com%2fth%2fid%2fR.4be69a009512ee65fe833faf2fadada9%3frik%3dEln6QHvpOGljww%26pid%3dImgRaw%26r%3d0&exph=600&expw=800&q=tetris+electronika+60&simid=608051396628778329&FORM=IRPRST&ck=67B837FFF5150B8EB1AA2FBCB818A96A&selectedIndex=2)
 
 - **Dr Mario**: In this game created by Nintendo in 1990, pills of two colors are dropped into the playing field. These pills can be of three different colors: yellow, blue and red, which must be aligned with the viruses of these same colors that appear on the screen. The main objective of the game is to make all the viruses disappear by forming lines of four or more blocks. 
 
