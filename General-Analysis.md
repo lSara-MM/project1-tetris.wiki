@@ -67,10 +67,8 @@ The game was released for the platform JAMMA (arcade) with Atari 8-bit custom PC
 * Cocktail
 * Cabaret/Mini (Klax Cabaret factory conversio)
   
-u
-
-c
-
+![Upright cabinet Tetris](https://arcadeologia.es/img/catalogo/tetris/tetris_3.png)
+![Cocktail cabinet Tetris](https://external-preview.redd.it/FHWFDrrtkUsPMpDK9bQ1wRPyihljM3Pb3GZpVCc76kI.jpg?auto=webp&s=f2f47825aae22ac862dfa88da94f9245d2882a29)
 ![Mini cabinet Tetris](https://m.media-amazon.com/images/I/81zQZCP2hsL._AC_SY879_.jpg)
 
 ## History
