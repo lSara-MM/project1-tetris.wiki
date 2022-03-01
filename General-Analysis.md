@@ -56,7 +56,7 @@ The game was released for the platform JAMMA (arcade) with Atari 8-bit custom PC
 * Number of Simultaneous Players: 2
 * Control Panel Layout: Multiple Player Ambidextrous
 
-
+![Tetris arcade machine](https://stopxwhispering.files.wordpress.com/2015/04/atari-tetris-arcade-joysticks.jpg)
 
 **Graphics**: The game only uses font-mapped graphics and there are no sprite graphics (IC a 35ª).
 
