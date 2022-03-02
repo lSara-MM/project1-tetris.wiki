@@ -34,14 +34,14 @@ Alberto Hidalgo García:
 
 ## Index
 
-1. [General Analysis](2.-GeneralAnalysis)
+1. [General Analysis](1.-General-Analysis)
 
-2. [Design](3.-Design)
+2. [Design](2.-Design)
 
-3. [UI](4.-UI)
+3. [UI](3.-UI)
 
-4. [Audio](5.-Audio)
+4. [Audio](4.-Audio)
 
-5. [Art](6.-Art)
+5. [Art](5.-Art)
 
-6. [References](7.-References)
+6. [References](6.-References)
