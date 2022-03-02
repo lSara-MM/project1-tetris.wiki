@@ -10,12 +10,17 @@ The goal of the arcade machine version was to complete as many levels as possibl
 The students involved (names and github accounts) and their responsibilities.
 
 - Sonia Cristina Ojeda Lanz:
-  - la rara
+  - 
+  - https://github.com/SoniaOL
 - Sara Qiao Martínez Mauri: 
-  - la rara 2
+  - 
+  - https://github.com/lSara-MM
 - Andreu Nosàs Soler:
-  - lo que quieras
+  - 
+  - https://github.com/AndyCubico
 - Yina Lin:
-  - nose
+  -
+  - https://github.com/Aniyl
 - Alberto Hidalgo García:
-  - el borde
+  -
+  - https://github.com/TheimerTR
