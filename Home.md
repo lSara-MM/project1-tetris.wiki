@@ -34,18 +34,14 @@ Alberto Hidalgo García:
 
 ## Index
 
-1. [General Analysis](.GENERALANALYSIS)
+1. [General Analysis](2.-GeneralAnalysis)
 
-2. [Design](.DESIGN)
+2. [Design](3.-Design)
 
-3. [UI](.UI)
+3. [UI](4.-UI)
 
-4. [Audio](.AUDIO)
+4. [Audio](5.-Audio)
 
-5. [Art](.ART)
+5. [Art](6.-Art)
 
-6. [References](.REFERENCES)
-
-6. [References](6.-References)
-
-6. [References](https://github.com/lSara-MM/project1-tetris/wiki/6.-References)
+6. [References](7.-References)
