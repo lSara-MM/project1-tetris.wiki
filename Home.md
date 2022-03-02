@@ -9,13 +9,14 @@ The goal of the arcade machine version was to complete as many levels as possibl
 
 The students involved (names and github accounts) and their responsibilities.
 
-- Sonia Cristina Ojeda Lanz:
-  - 
-  - https://github.com/SoniaOL
-- Sara Qiao Martínez Mauri: 
+Sonia Cristina Ojeda Lanz:
+- 
+- https://github.com/SoniaOL
+
+Sara Qiao Martínez Mauri: 
   - 
   - https://github.com/lSara-MM
-- Andreu Nosàs Soler:
+Andreu Nosàs Soler:
   - 
   - https://github.com/AndyCubico
 - Yina Lin:
