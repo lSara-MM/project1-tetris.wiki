@@ -9,19 +9,23 @@ The goal of the arcade machine version was to complete as many levels as possibl
 
 The students involved (names and github accounts) and their responsibilities.
 
-* Sonia Cristina Ojeda Lanz:
-  - 
-  - https://github.com/SoniaOL
+# Team members
+Sonia Cristina Ojeda Lanz:
+* role
+* GitHub account: [SoniaOL](https://github.com/SoniaOL)
 
 Sara Qiao Martínez Mauri: 
-  - 
-  - https://github.com/lSara-MM
+* role
+* GitHub account: [lSara-MM](https://github.com/lSara-MM)
+
 Andreu Nosàs Soler:
-  - 
-  - https://github.com/AndyCubico
-- Yina Lin:
-  -
-  - https://github.com/Aniyl
-- Alberto Hidalgo García:
-  -
-  - https://github.com/TheimerTR
+* role
+* GitHub account: [AndyCubico](https://github.com/AndyCubico)
+
+Yina Lin:
+* role
+* GitHub account: [Aniyl](https://github.com/Aniyl)
+
+Alberto Hidalgo García:
+* role
+* GitHub account: [TherimerTR](https://github.com/TheimerTR)
