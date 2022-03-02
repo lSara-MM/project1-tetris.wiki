@@ -33,15 +33,15 @@ Alberto Hidalgo García:
 * GitHub account: [TherimerTR](https://github.com/TheimerTR)
 
 ## Index
-1. [General analysis] (.General Analysis)
 
+1. [General Analysis](.GENERALANALYSIS)
 
-2. Design
+2. [Design](.DESIGN)
 
-3. UI
+3. [UI](.UI)
 
-4. Audio
+4. [Audio](.AUDIO)
 
-5. Art
+5. [Art](.ART)
 
-6. References
+6. [References](.REFERENCES)
