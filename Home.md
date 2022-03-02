@@ -46,4 +46,6 @@ Alberto Hidalgo García:
 
 6. [References](.REFERENCES)
 
-6. [References]
+6. [References](6.-References)
+
+6. [References](https://github.com/lSara-MM/project1-tetris/wiki/6.-References)
