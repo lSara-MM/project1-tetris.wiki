@@ -45,3 +45,5 @@ Alberto Hidalgo García:
 5. [Art](.ART)
 
 6. [References](.REFERENCES)
+
+6. [6. References](.REFERENCES)
