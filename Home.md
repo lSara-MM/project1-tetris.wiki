@@ -46,4 +46,4 @@ Alberto Hidalgo García:
 
 6. [References](.REFERENCES)
 
-6. [6. References](.REFERENCES)
+6. [6. References](.6.REFERENCES)
