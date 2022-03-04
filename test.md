@@ -1,1 +1,1 @@
-hgfbdv
+![ruso 3](https://github.com/lSara-MM/project1-tetris/blob/main/Sprites/Rus/3.%20gif%20full%20version.gif)
