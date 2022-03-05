@@ -1,5 +1,8 @@
 # Welcome!
 ## Quokka Games Studios: Tetris (1988)
+
+![Logo](https://github.com/lSara-MM/project1-tetris/blob/main/SS/Logo/LogoQuokka.png)
+
 ## Game Description 
 Title: Tetris.
 
