@@ -16,23 +16,23 @@ The students involved (names and github accounts) and their responsibilities:
 ![WhatsApp Image 2022-03-04 at 2 28 37 PM](https://user-images.githubusercontent.com/93879867/156882727-0b125d55-db88-4446-aa54-bbc8fd6eba97.jpeg)
 
 Sonia Cristina Ojeda Lanz:
-* role
+* Art Design
 * GitHub account: [SoniaOL](https://github.com/SoniaOL)
 
 Sara Qiao Martínez Mauri: 
-* role
+* Managment
 * GitHub account: [lSara-MM](https://github.com/lSara-MM)
 
 Andreu Nosàs Soler:
-* role
+* Q&A
 * GitHub account: [AndyCubico](https://github.com/AndyCubico)
 
 Yina Lin:
-* role
+* Audio
 * GitHub account: [Aniyl](https://github.com/Aniyl)
 
 Alberto Hidalgo García:
-* role
+* Code
 * GitHub account: [TherimerTR](https://github.com/TheimerTR)
 
 ## Index
