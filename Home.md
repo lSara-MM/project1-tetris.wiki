@@ -9,7 +9,7 @@ The arcade game features a standard mode by levels. In addition, there is a two-
 
 The goal of the arcade machine version was to complete as many levels as possible by forming a specific number of rows with the blocks randomly given. Furthermore, in the competitive mode, whoever accomplished the objective first would gain bonus points.
 
-The students involved (names and github accounts) and their responsibilities.
+The students involved (names and github accounts) and their responsibilities:
 
 ## Team members
 Sonia Cristina Ojeda Lanz:
