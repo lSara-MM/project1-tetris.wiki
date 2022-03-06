@@ -4,6 +4,9 @@
 ![Logo](https://github.com/lSara-MM/project1-tetris/blob/main/SS/Logo/LogoQuokka.png)
 
 ## Game Description 
+
+![game title](https://www.google.com/url?sa=i&url=http%3A%2F%2Freliveandplay.com%2Fretrocediendo-tiempo-4-tetris-1988%2F&psig=AOvVaw1sShXpHQerEOFQjcLIetug&ust=1646656143489000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCLD206a-sfYCFQAAAAAdAAAAABAD)
+
 Title: Tetris.
 
 Tetris is one of the most unique and popular games in history, categorized as a puzzle title, was created by Atari Games for the Atari Arcade in 1988. One year later, it was ported to the NES (Nintendo Entertainment System), and more recently the mobile versión of EA (Electronic Arts), with approximately 170 Millions of copies sold until today.  
