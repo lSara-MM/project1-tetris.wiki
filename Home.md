@@ -5,7 +5,7 @@
 
 ## Game Description 
 
-![game title](https://www.google.com/url?sa=i&url=http%3A%2F%2Freliveandplay.com%2Fretrocediendo-tiempo-4-tetris-1988%2F&psig=AOvVaw1sShXpHQerEOFQjcLIetug&ust=1646656143489000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCLD206a-sfYCFQAAAAAdAAAAABAD)
+![game title](https://i0.wp.com/reliveandplay.com/wp-content/uploads/tetris-arcade-portada.jpg?fit=1167%2C723)
 
 Title: Tetris.
 
