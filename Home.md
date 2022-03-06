@@ -19,7 +19,7 @@ The students involved (names and github accounts) and their responsibilities:
 
 ## Team members
 
-![WhatsApp Image 2022-03-04 at 2 28 37 PM](https://user-images.githubusercontent.com/93879867/156882727-0b125d55-db88-4446-aa54-bbc8fd6eba97.jpeg)
+![Group photo](https://github.com/lSara-MM/project1-tetris/blob/main/SS/group%20photo.png?raw=true)
 
 Sonia Cristina Ojeda Lanz:
 * Art Design
